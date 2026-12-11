@@ -1,0 +1,75 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <style>
+    body {
+        font-family: Arial, sans-serif;
+        background: rgb(73, 3, 139);
+        color: aqua;
+        padding: 4vw;
+    }
+
+    form {
+        width: 60vw;
+        margin: auto;
+    }
+    fieldset {
+    background: rgb(53, 4, 100);
+    border: none;
+    border-radius: 15px;
+    padding: 30px;
+    }
+    legend {
+    background: #1e40af;
+    color: white;
+    padding: 1vw;
+    border-radius: 8px;
+    font-size: 22px;
+    font-weight: bold;
+    }
+
+</style>
+</head>
+<body>
+    <form name="f1">
+        <fieldset>
+        <legend>Feedback!</legend>
+            Are you a student or teacher: <input type="radio" name="per" >Student<input type="radio" name="per">teacher<br><br>
+            Enter your ID please: <input type="text" maxlength="20" placeholder="ID" name="id"><br><br>
+            Enter your name please: <input type="text" maxlength="70" placeholder="your name pls" name="na"><br><br>
+            If you are a student please select your academic year: <select name="sel">
+                <option>1st year</option>
+                <option>2nd year</option>
+                <option>3th year</option>
+                <option>4th year</option>
+            </select><br><br>
+            Please enter your birth date: <input type="date" name="birth"><br><br>
+            Did you faced any problem while using our web page? <input type="checkbox" name="pr">Yes <input type="checkbox" checked name="pr">No
+            <br><br>
+            If yes what is the problem do you faced? <input type="text" maxlength="150" placeholder="write you problem here!" name="y">
+            <br><br>
+            Any recommendation? <input type="text" maxlength="300"><br><br>
+            
+            <input type="submit" style="background-color: black;color: rgb(236, 246, 148);" onclick="fo();">&nbsp;&nbsp; <input type="reset" style="background-color: black;color: rgb(236, 246, 148);"value="clear" >
+        </fieldset>
+    </form>
+    <script>
+        function fo(){
+        var a=document.f1.per.value;
+        var b=document.f1.sel.value;
+        var c=document.f1.id.value;
+        var d=document.f1.birth.value;
+        var e=document.f1.pr.value;
+        var f=document.f1.y.value;
+        var g=document.f1.na.value;
+        var h = "Thank you " + g +  " ID = " + c + " for your feedback!";
+
+        document.write(h);
+        
+        }
+        
+    </script>
+</body>
+</html>
